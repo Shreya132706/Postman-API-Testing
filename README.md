@@ -36,20 +36,23 @@ This project demonstrates practical knowledge of API testing using Postman. It c
 4. Select the downloaded JSON file.
 5. Configure the required environment variables.
 6. Execute the API requests.
+
 ## Project Screenshots
 
 ### GET Product Request
-![GET Product](Screenshots/GetProduct.png)
+![GET Product](GetProduct.png)
 
 ### POST Request
-![POST Request](Screenshots/PostRequest.png)
+![POST Request](PostRequest.png)
 
 ### Environment Variables
-![Environment](Screenshots/Environment.png)
+![Environment](Environment.png)
 
 ### Collection Runner
-![Collection Runner](Screenshots/CollectionRunner.png)
+![Collection Runner](CollectionRunner.png)
 
+### GET User Profile
+![GET User Profile](GetUserProfile.png)
 
 ## Key Learning Outcomes
 - Understanding REST API communication.
