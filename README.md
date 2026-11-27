@@ -28,6 +28,28 @@ This project demonstrates practical knowledge of API testing using Postman. It c
 ## Project Structure
 - Collections: Exported Postman collection.
 - Screenshots: Evidence of API requests and testing.
+ ## How to Run This Project
+
+1. Download the collection JSON file.
+2. Open Postman.
+3. Click Import.
+4. Select the downloaded JSON file.
+5. Configure the required environment variables.
+6. Execute the API requests.
+## Project Screenshots
+
+### GET Product Request
+![GET Product](Screenshots/GetProduct.png)
+
+### POST Request
+![POST Request](Screenshots/PostRequest.png)
+
+### Environment Variables
+![Environment](Screenshots/Environment.png)
+
+### Collection Runner
+![Collection Runner](Screenshots/CollectionRunner.png)
+
 
 ## Key Learning Outcomes
 - Understanding REST API communication.
